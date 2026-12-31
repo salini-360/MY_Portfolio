@@ -1,0 +1,1102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f7f6f1">
+<title>Packages & Pricing | Saliniwebworks</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --paper:#f7f6f1;
+  --white:#fff;
+  --ink:#292923;
+  --muted:#77766e;
+  --orange:#e87950;
+  --line:#e8e5dc;
+  --green:#8b9d82;
+}
+
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html { scroll-behavior:smooth; }
+
+body {
+  font-family:'DM Sans',sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  overflow-x:hidden;
+}
+
+a { text-decoration:none; color:inherit; }
+button { font:inherit; }
+
+/* HEADER */
+
+.header {
+  width:100%;
+  padding:19px 7%;
+  display:flex;
+  justify-content:flex-start;
+  align-items:center;
+  border-bottom:1px solid var(--line);
+  background:var(--paper);
+}
+
+.logo {
+  font-family:'Manrope',sans-serif;
+  font-size:23px;
+  font-weight:800;
+  letter-spacing:-1.3px;
+}
+
+.logo span { color:var(--orange); }
+
+.logo:hover { opacity:.75; }
+
+/* HERO */
+
+.hero {
+  padding:90px 8% 70px;
+  max-width:1450px;
+  margin:auto;
+}
+
+.hero-top {
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-end;
+  gap:30px;
+}
+
+.eyebrow {
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  color:var(--orange);
+  margin-bottom:24px;
+}
+
+.eyebrow::before {
+  content:"";
+  width:27px;
+  height:2px;
+  background:var(--orange);
+}
+
+.hero h1 {
+  font-family:'Manrope',sans-serif;
+  font-size:clamp(42px,6vw,78px);
+  line-height:1.08;
+  letter-spacing:-4px;
+  max-width:780px;
+  font-weight:800;
+}
+
+.hero h1 span { color:var(--orange); }
+
+.hero-description {
+  max-width:390px;
+  color:var(--muted);
+  font-size:14px;
+  line-height:1.9;
+  padding-bottom:8px;
+}
+
+/* INFO STRIP */
+
+.info-strip {
+  max-width:1250px;
+  margin:auto;
+  padding:20px 8%;
+  display:flex;
+  align-items:center;
+  gap:35px;
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+  flex-wrap:wrap;
+}
+
+.info-item {
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-size:12px;
+  font-weight:600;
+  color:var(--muted);
+}
+
+.info-item span {
+  color:var(--orange);
+  font-size:16px;
+}
+
+/* MAIN */
+
+.packages-area {
+  max-width:1450px;
+  margin:auto;
+  padding:75px 8% 80px;
+}
+
+.section-heading {
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-end;
+  gap:20px;
+  margin-bottom:32px;
+}
+
+.section-heading h2 {
+  font-family:'Manrope',sans-serif;
+  font-size:29px;
+  letter-spacing:-1.2px;
+}
+
+.section-heading p {
+  font-size:12px;
+  color:var(--muted);
+}
+
+/* CATEGORY TABS */
+
+.category-list {
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  padding-bottom:32px;
+  border-bottom:1px solid var(--line);
+}
+
+.category-btn {
+  border:1px solid #dedbd1;
+  background:transparent;
+  color:var(--ink);
+  padding:13px 19px;
+  border-radius:50px;
+  font-size:12px;
+  font-weight:700;
+  cursor:pointer;
+  transition:.3s ease;
+}
+
+.category-btn:hover {
+  border-color:var(--orange);
+  color:var(--orange);
+}
+
+.category-btn.active {
+  background:var(--ink);
+  color:white;
+  border-color:var(--ink);
+}
+
+/* SELECTED CATEGORY */
+
+.category-intro {
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-end;
+  gap:20px;
+  padding:42px 0 30px;
+}
+
+.category-title-row {
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:14px;
+}
+
+.category-intro h3 {
+  font-family:'Manrope',sans-serif;
+  font-size:clamp(27px,4vw,40px);
+  letter-spacing:-1.5px;
+}
+
+.package-count {
+  display:inline-flex;
+  align-items:center;
+  padding:7px 12px;
+  background:#f1e9e2;
+  color:var(--orange);
+  border-radius:30px;
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:.5px;
+  white-space:nowrap;
+}
+
+.category-intro p {
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.7;
+  max-width:470px;
+  margin-top:9px;
+}
+
+.category-number {
+  font-family:'Manrope',sans-serif;
+  font-size:42px;
+  font-weight:800;
+  color:#e6e1d6;
+  white-space:nowrap;
+}
+
+/* PACKAGE GRID */
+
+.package-grid {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:18px;
+  align-items:stretch;
+}
+
+.package-card {
+  background:var(--white);
+  border:1px solid var(--line);
+  border-radius:17px;
+  padding:28px 25px 25px;
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  min-width:0;
+  transition:transform .3s ease,box-shadow .3s ease;
+}
+
+.package-card:hover {
+  transform:translateY(-6px);
+  box-shadow:0 18px 40px rgba(41,41,35,.07);
+}
+
+.package-card.featured {
+  border:1.5px solid var(--orange);
+  background:#fffdfa;
+}
+
+.popular-label {
+  position:absolute;
+  right:18px;
+  top:-12px;
+  background:var(--orange);
+  color:white;
+  padding:6px 12px;
+  font-size:9px;
+  font-weight:800;
+  letter-spacing:1px;
+  border-radius:30px;
+  text-transform:uppercase;
+}
+
+.package-top {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:8px;
+  margin-bottom:22px;
+}
+
+.package-index {
+  color:var(--orange);
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:1.5px;
+}
+
+.package-name {
+  font-family:'Manrope',sans-serif;
+  font-size:21px;
+  font-weight:800;
+  letter-spacing:-.7px;
+}
+
+/* PRICE */
+
+.price-area {
+  padding:20px 0 17px;
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+}
+
+.price-caption {
+  font-size:10px;
+  color:var(--muted);
+  font-weight:700;
+  text-transform:uppercase;
+  letter-spacing:1.3px;
+  margin-bottom:7px;
+}
+
+.price {
+  font-family:'Manrope',sans-serif;
+  font-size:clamp(31px,3vw,43px);
+  font-weight:800;
+  letter-spacing:-2px;
+  color:var(--orange);
+  line-height:1.2;
+  overflow-wrap:anywhere;
+}
+
+.price small {
+  font-size:13px;
+  letter-spacing:0;
+  color:var(--muted);
+  font-weight:600;
+}
+
+.duration {
+  margin-top:15px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  background:#f5f2eb;
+  border-radius:10px;
+  padding:12px 13px;
+  gap:8px;
+}
+
+.duration-label {
+  font-size:10px;
+  font-weight:700;
+  color:var(--muted);
+}
+
+.duration-value {
+  font-family:'Manrope',sans-serif;
+  font-size:14px;
+  font-weight:800;
+  color:var(--ink);
+  text-align:right;
+}
+
+/* FEATURES */
+
+.features-heading {
+  font-size:11px;
+  font-weight:800;
+  margin:24px 0 14px;
+}
+
+.features {
+  list-style:none;
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  margin-bottom:28px;
+  flex:1;
+}
+
+.features li {
+  display:flex;
+  align-items:flex-start;
+  gap:10px;
+  color:#65645d;
+  font-size:12px;
+  line-height:1.6;
+}
+
+.features li::before {
+  content:"✓";
+  color:var(--green);
+  font-weight:800;
+  font-size:13px;
+  flex-shrink:0;
+}
+
+/* CONTACT BUTTON */
+
+.contact-btn {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 17px;
+  border:1px solid var(--ink);
+  border-radius:9px;
+  color:var(--ink);
+  font-size:12px;
+  font-weight:800;
+  transition:.3s ease;
+}
+
+.contact-btn span {
+  color:var(--orange);
+  font-size:18px;
+}
+
+.contact-btn:hover {
+  background:var(--ink);
+  color:white;
+}
+
+/* NOTE */
+
+.package-note {
+  margin-top:28px;
+  padding:20px 22px;
+  background:#eeece4;
+  border-radius:12px;
+  display:flex;
+  align-items:flex-start;
+  gap:13px;
+}
+
+.note-icon {
+  color:var(--orange);
+  font-size:19px;
+}
+
+.package-note p {
+  font-size:11px;
+  line-height:1.8;
+  color:var(--muted);
+}
+
+.package-note strong { color:var(--ink); }
+
+/* RETURN TO PORTFOLIO */
+
+.return-portfolio {
+  display:flex;
+  justify-content:center;
+  padding:5px 20px 75px;
+}
+
+.return-portfolio a {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+  padding:14px 23px;
+  border:1px solid var(--line);
+  border-radius:9px;
+  color:var(--ink);
+  background:transparent;
+  font-size:13px;
+  font-weight:700;
+  transition:all .3s ease;
+}
+
+.return-portfolio a span {
+  color:var(--orange);
+  font-size:19px;
+  transition:transform .3s ease;
+}
+
+.return-portfolio a:hover {
+  background:var(--orange);
+  border-color:var(--orange);
+  color:white;
+  transform:translateY(-3px);
+}
+
+.return-portfolio a:hover span {
+  color:white;
+  transform:translateX(-4px);
+}
+
+/* FOOTER */
+
+.footer {
+  padding:30px 8%;
+  border-top:1px solid var(--line);
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:15px;
+}
+
+.footer p {
+  color:var(--muted);
+  font-size:11px;
+}
+
+.footer strong { color:var(--ink); }
+
+/* TABLET */
+
+@media(max-width:950px) {
+  .hero-top { display:block; }
+
+  .hero-description { margin-top:25px; }
+
+  .package-grid {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    row-gap:25px;
+  }
+}
+
+/* MOBILE */
+
+@media(max-width:650px) {
+  .header { padding:17px 6%; }
+
+  .logo { font-size:20px; }
+
+  .hero { padding:65px 6% 50px; }
+
+  .hero h1 {
+    font-size:45px;
+    letter-spacing:-2.5px;
+  }
+
+  .hero-description { font-size:13px; }
+
+  .packages-area { padding:55px 6% 60px; }
+
+  .section-heading { display:block; }
+
+  .section-heading h2 { font-size:25px; }
+
+  .section-heading p { margin-top:8px; }
+
+  .category-list {
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:9px;
+  }
+
+  .category-btn {
+    padding:12px 8px;
+    font-size:10px;
+  }
+
+  .category-intro {
+    align-items:flex-start;
+    padding:32px 0 25px;
+  }
+
+  .category-title-row { gap:10px; }
+
+  .category-intro h3 { font-size:27px; }
+
+  .package-count {
+    font-size:9px;
+    padding:6px 9px;
+  }
+
+  .category-number { font-size:29px; }
+
+  .package-grid {
+    grid-template-columns:1fr;
+    gap:24px;
+  }
+
+  .package-card { padding:25px 22px 22px; }
+
+  .price { font-size:39px; }
+
+  .return-portfolio { padding:0 20px 55px; }
+
+  .return-portfolio a {
+    width:100%;
+    max-width:280px;
+  }
+
+  .footer {
+    padding:25px 6%;
+    flex-direction:column;
+    text-align:center;
+  }
+}
+
+@media(max-width:380px) {
+  .hero h1 { font-size:39px; }
+
+  .category-btn { font-size:9px; }
+
+  .package-card { padding:23px 18px; }
+
+  .package-name { font-size:19px; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER: CLICK THE LOGO TO RETURN HOME -->
+
+<header class="header">
+  <a href="index.html#home" class="logo" aria-label="Return to Saliniwebworks home">
+    saliniweb<span>works.</span>
+  </a>
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero">
+  <div class="hero-top">
+    <div>
+      <div class="eyebrow">Packages & Pricing</div>
+
+      <h1>
+        The right solution.<br>
+        <span>Clear pricing.</span>
+      </h1>
+    </div>
+
+    <p class="hero-description">
+      Every business has different digital needs.
+      Explore the packages, compare the features
+      and choose a solution that works for your business.
+    </p>
+  </div>
+</section>
+
+<!-- PACKAGES -->
+
+<section class="packages-area">
+
+  <div class="section-heading">
+    <h2>Explore packages</h2>
+    <p>Select a service to view available packages.</p>
+  </div>
+
+  <!-- CATEGORY BUTTONS -->
+
+  <div class="category-list" id="categoryList">
+
+    <button class="category-btn active" data-category="single">
+      Single Page Website
+    </button>
+
+    <button class="category-btn" data-category="multi">
+      Multi-page Website
+    </button>
+
+    <button class="category-btn" data-category="menu">
+      QR Menu
+    </button>
+
+    <button class="category-btn" data-category="enquiry">
+      Enquiry Form
+    </button>
+
+    <button class="category-btn" data-category="google">
+      Google Business Profile
+    </button>
+
+    <button class="category-btn" data-category="maintenance">
+      Website Maintenance
+    </button>
+
+  </div>
+
+  <!-- SELECTED CATEGORY DETAILS -->
+
+  <div class="category-intro">
+    <div>
+      <div class="category-title-row">
+        <h3 id="categoryTitle">Single Page Website</h3>
+        <span class="package-count" id="packageCount">03 Packages</span>
+      </div>
+
+      <p id="categoryDescription">
+        A complete scrolling website to introduce your business and connect with customers.
+      </p>
+    </div>
+
+    <div class="category-number" id="categoryNumber">01 / 06</div>
+  </div>
+
+  <!-- DYNAMIC PACKAGE CARDS -->
+
+  <div class="package-grid" id="packageGrid"></div>
+
+  <!-- CUSTOM PACKAGE NOTE -->
+
+  <div class="package-note">
+    <div class="note-icon">ⓘ</div>
+    <p>
+      <strong>Need something customised?</strong>
+      If your requirements are different from the listed packages,
+      contact me to discuss a suitable solution.
+      Domain charges, where applicable, are separate unless specifically mentioned.
+    </p>
+  </div>
+
+</section>
+
+<!-- RETURN TO PORTFOLIO -->
+
+<div class="return-portfolio">
+  <a href="index.html#home">
+    <span>←</span>
+    Return to My Portfolio
+  </a>
+</div>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+  <p>© 2026 <strong>Saliniwebworks.</strong> All rights reserved.</p>
+  <p>Designed with care · Built for your business.</p>
+</footer>
+
+<script>
+
+/* PACKAGE INFORMATION */
+
+const packageData = {
+
+  single: {
+    title: "Single Page Website",
+    description: "A complete scrolling website to introduce your business and connect with customers.",
+    number: "01 / 06",
+    packages: [
+      {
+        name: "Basic",
+        price: "₹3,000",
+        duration: "7–10 Days",
+        features: [
+          "Home, About, Services, Gallery & Contact",
+          "WhatsApp contact button",
+          "Instagram integration",
+          "Responsive mobile-friendly design",
+          "Basic animations",
+          "Free hosting"
+        ]
+      },
+      {
+        name: "Standard",
+        price: "₹3,500",
+        duration: "10–12 Days",
+        popular: true,
+        features: [
+          "Everything in Basic",
+          "Modern and refined design",
+          "Smooth animations",
+          "Testimonials section",
+          "Enhanced gallery",
+          "Enquiry form",
+          "Google Maps integration",
+          "Free hosting"
+        ]
+      },
+      {
+        name: "Premium",
+        price: "₹4,000",
+        duration: "10–12 Days",
+        features: [
+          "Everything in Standard",
+          "Advanced gallery layout",
+          "Before & after showcase",
+          "Premium animations",
+          "Google Reviews section",
+          "Improved basic SEO",
+          "Free hosting"
+        ]
+      }
+    ]
+  },
+
+  multi: {
+    title: "Multi-page Website",
+    description: "A structured website with dedicated pages for businesses that need more space to showcase their services.",
+    number: "02 / 06",
+    packages: [
+      {
+        name: "Basic",
+        price: "₹5,000",
+        duration: "10–12 Days",
+        features: [
+          "Up to 4 pages",
+          "Home, About, Services & Contact",
+          "Responsive design",
+          "Basic animations",
+          "Contact information",
+          "Free hosting"
+        ]
+      },
+      {
+        name: "Standard",
+        price: "₹6,500",
+        duration: "12–15 Days",
+        popular: true,
+        features: [
+          "Up to 5 pages",
+          "Projects / Gallery section",
+          "Testimonials",
+          "Enquiry form",
+          "Google Maps integration",
+          "Smooth animations",
+          "Basic SEO",
+          "Free hosting"
+        ]
+      },
+      {
+        name: "Premium",
+        price: "₹8,000",
+        duration: "15–18 Days",
+        features: [
+          "6–7 pages",
+          "Project detail sections",
+          "Project categories",
+          "Before & after showcase",
+          "Google Reviews section",
+          "Advanced enquiry form",
+          "Advanced animations",
+          "Basic SEO",
+          "Free hosting"
+        ]
+      }
+    ]
+  },
+
+  menu: {
+    title: "Digital QR Menus",
+    description: "Let customers access your business menu instantly through a QR code.",
+    number: "03 / 06",
+    packages: [
+      {
+        name: "QR Flipbook",
+        price: "₹200",
+        duration: "Based on pages",
+        features: [
+          "Digital flipbook menu",
+          "Page-turning experience",
+          "Food and product images",
+          "Mobile-friendly layout",
+          "QR code access",
+          "Free hosting"
+        ],
+        priceNote: "Per page"
+      },
+      {
+        name: "QR Menu Website",
+        price: "₹1,500",
+        duration: "5–7 Days",
+        popular: true,
+        features: [
+          "Custom digital menu website",
+          "Menu categories",
+          "Images and descriptions",
+          "Price display",
+          "Mobile-friendly design",
+          "QR code access",
+          "Free hosting"
+        ],
+        priceNote: "Starting from"
+      }
+    ]
+  },
+
+  enquiry: {
+    title: "Customer Enquiry Forms",
+    description: "Make it easier for customers to send their details and enquiries directly to your business.",
+    number: "04 / 06",
+    packages: [
+      {
+        name: "Basic",
+        price: "₹500",
+        duration: "2–3 Days",
+        features: [
+          "Custom enquiry form",
+          "Customer detail fields",
+          "Service detail fields",
+          "WhatsApp message integration",
+          "Mobile-friendly design"
+        ]
+      },
+      {
+        name: "Standard",
+        price: "₹1,500",
+        duration: "4–6 Days",
+        popular: true,
+        features: [
+          "Everything in Basic",
+          "Google Sheets integration",
+          "Automatic enquiry storage",
+          "Call and WhatsApp buttons",
+          "Custom form fields"
+        ]
+      },
+      {
+        name: "Premium",
+        price: "₹3,500",
+        duration: "7–10 Days",
+        features: [
+          "Everything in Standard",
+          "Private admin dashboard",
+          "Secure login",
+          "Manage enquiry records",
+          "Dashboard interface"
+        ]
+      }
+    ]
+  },
+
+  google: {
+    title: "Google Business Profile",
+    description: "Get help setting up and organising your business information on Google.",
+    number: "05 / 06",
+    packages: [
+      {
+        name: "Profile Setup",
+        price: "₹499",
+        duration: "2–3 Days",
+        popular: true,
+        features: [
+          "Business profile setup assistance",
+          "Business category selection",
+          "Business description",
+          "Contact details and working hours",
+          "Address or service area",
+          "Website and social links",
+          "Photo upload assistance",
+          "Basic profile optimisation"
+        ]
+      }
+    ]
+  },
+
+  maintenance: {
+    title: "Website Maintenance",
+    description: "Keep your existing website updated with small changes and regular content improvements.",
+    number: "06 / 06",
+    packages: [
+      {
+        name: "Basic Care",
+        price: "₹499",
+        duration: "Monthly",
+        features: [
+          "Up to 2 small content updates",
+          "Text and image changes",
+          "Content corrections",
+          "Link and button checks",
+          "Basic mobile display check"
+        ]
+      },
+      {
+        name: "Standard Care",
+        price: "₹999",
+        duration: "Monthly",
+        popular: true,
+        features: [
+          "Up to 4 small content updates",
+          "Image and service updates",
+          "Testimonial updates",
+          "Functionality checks",
+          "Basic website support"
+        ]
+      }
+    ]
+  }
+
+};
+
+/* ELEMENT REFERENCES */
+
+const packageGrid = document.getElementById("packageGrid");
+const categoryTitle = document.getElementById("categoryTitle");
+const categoryDescription = document.getElementById("categoryDescription");
+const categoryNumber = document.getElementById("categoryNumber");
+const packageCount = document.getElementById("packageCount");
+const categoryButtons = document.querySelectorAll(".category-btn");
+
+/* RENDER PACKAGES */
+
+function renderPackages(category) {
+
+  const data = packageData[category];
+
+  categoryTitle.textContent = data.title;
+  categoryDescription.textContent = data.description;
+  categoryNumber.textContent = data.number;
+
+  const count = data.packages.length;
+
+  packageCount.textContent =
+    `${String(count).padStart(2, "0")} ${count === 1 ? "Package" : "Packages"}`;
+
+  packageGrid.innerHTML = data.packages.map((item, index) => {
+
+    return `
+      <article class="package-card ${item.popular ? "featured" : ""}">
+
+        ${item.popular ? '<div class="popular-label">Popular choice</div>' : ''}
+
+        <div class="package-top">
+          <span class="package-index">
+            PACKAGE ${String(index + 1).padStart(2, "0")}
+          </span>
+
+          <span class="package-name">${item.name}</span>
+        </div>
+
+        <div class="price-area">
+
+          <div class="price-caption">
+            ${item.priceNote || "Package price"}
+          </div>
+
+          <div class="price">
+            ${item.price}
+            ${item.price === "₹200" ? '<small>/ page</small>' : ''}
+          </div>
+
+          <div class="duration">
+            <span class="duration-label">ESTIMATED DELIVERY</span>
+            <span class="duration-value">${item.duration}</span>
+          </div>
+
+        </div>
+
+        <div class="features-heading">WHAT'S INCLUDED</div>
+
+        <ul class="features">
+          ${item.features.map(feature => `<li>${feature}</li>`).join("")}
+        </ul>
+
+        <a href="index.html#contact" class="contact-btn">
+          Contact Me
+          <span>↗</span>
+        </a>
+
+      </article>
+    `;
+
+  }).join("");
+
+}
+
+/* CATEGORY BUTTON EVENTS */
+
+categoryButtons.forEach(button => {
+
+  button.addEventListener("click", () => {
+
+    categoryButtons.forEach(btn => btn.classList.remove("active"));
+
+    button.classList.add("active");
+
+    renderPackages(button.dataset.category);
+
+  });
+
+});
+
+/* INITIAL CATEGORY */
+
+renderPackages("single");
+
+</script>
+
+</body>
+</html>
